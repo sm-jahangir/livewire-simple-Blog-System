@@ -33,6 +33,7 @@
                                             wire:click="edit({{ $post->id }})">Edit</button> --}}
 
                                         <a href="{{ route('blog.edit', $post->id) }}" class="btn btn-sm btn-warning">Edit</a>
+                                        <a href="{{ route('blog.show', $post->id) }}" class="btn btn-sm btn-info">Show</a>
 
                                         <button class="btn btn-sm btn-danger" wire:click="delete({{ $post->id }})"
                                             onclick="return confirm('Are you sure?')">Delete</button>
