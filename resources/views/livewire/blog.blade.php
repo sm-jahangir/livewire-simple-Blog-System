@@ -54,7 +54,7 @@
                 <div class="card-header">
                     <div class="d-flex justify-content-between align-items-center">
                         <h2>Create Post</h2>
-                        <a href="{{ route('blog.create') }}" class="btn btn-sm btn-primary">Create Post</a>
+                        <a href="{{ route('blog.create') }}" class="btn btn-sm btn-primary">Create Post Page</a>
                     </div>
                 </div>
                 <div class="card-body">

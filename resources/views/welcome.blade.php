@@ -2,19 +2,23 @@
 
 @section('content')
 <div class="container">
-    <div class="row justify-content-center">
-        <div class="col-md-8">
-            <div class="card">
-                <div class="card-header">{{ __('Dashboard') }}</div>
 
-                <div class="card-body">
 
-                    <livewire:user />
+    <livewire:blog />
 
-                    <livewire:counter />
-                </div>
-            </div>
+    <br><br>
+    <hr>
+    <div class="row justify-content-between align-items-end">
+        <div class="col-md-6">
+            <h1>Livewire Counter</h1>
+            <livewire:counter />
         </div>
+
+        <div class="col-md-6">
+            <h1>User Name</h1>
+           <livewire:user />
+        </div>
+
     </div>
 </div>
 @endsection

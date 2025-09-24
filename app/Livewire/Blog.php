@@ -11,10 +11,14 @@ class Blog extends Component
     public $posts, $title, $slug, $body, $post_id;
     public $isEdit = false;
 
-    protected $rules = [
-        'title' => 'required',
-        'body' => 'required',
-    ];
+    public function rules()
+    {
+        return [
+            'title' => 'required',
+            'slug' => 'required|unique:posts,slug,' . ($this->post_id ?? ''),
+            'body' => 'required',
+        ];
+    }
 
     public function updatedTitle($value)
     {

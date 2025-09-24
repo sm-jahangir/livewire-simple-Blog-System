@@ -1,3 +1,3 @@
 <div>
-   <h1> Hello, {{ $authNameApp }}!</h1>
+   <h3> Hello, {{ $authNameApp }}!</h3>
 </div>
