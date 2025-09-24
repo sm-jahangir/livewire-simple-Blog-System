@@ -8,5 +8,10 @@ class Post extends Model
 {
     //
     protected $fillable = ['title', 'slug', 'body'];
-    
+
+    public function comments()
+    {
+        return $this->hasMany(Comment::class);
+    }
+
 }
