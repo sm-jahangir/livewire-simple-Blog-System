@@ -48,7 +48,10 @@
         <div class="col-md-6">
             <div class="card">
                 <div class="card-header">
-                    <h2>Create Post</h2>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h2>Create Post</h2>
+                        <a href="{{ route('blog.create') }}" class="btn btn-sm btn-primary">Create Post</a>
+                    </div>
                 </div>
                 <div class="card-body">
                     <form wire:submit.prevent="{{ $isEdit ? 'update' : 'store' }}">

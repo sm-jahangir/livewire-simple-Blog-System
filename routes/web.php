@@ -17,4 +17,5 @@ Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name
 // web.php
 Route::get('/user', User::class);
 Route::get('/counter', Counter::class);
-Route::get('/blog', App\Livewire\Blog::class);
+Route::get('/blog/create', App\Livewire\CreatePost::class)->name('blog.create');
+Route::get('/blog', App\Livewire\Blog::class)->name('blog.index');
