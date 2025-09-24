@@ -8,8 +8,17 @@
     <form wire:submit.prevent="update">
         <div class="mb-3">
             <label class="form-label">Title</label>
-            <input type="text" wire:model="title" class="form-control">
+            <input type="text" wire:model.live="title" class="form-control">
             @error('title') <span class="text-danger">{{ $message }}</span>@enderror
+        </div>
+
+        <div class="form-group mb-3">
+            <label for="slug">Slug</label>
+            <input type="text" wire:model="slug" class="form-control" id="slug" name="slug"
+                required>
+            @error('slug')
+                <span class="text-danger">{{ $message }}</span>
+            @enderror
         </div>
 
         <div class="mb-3">

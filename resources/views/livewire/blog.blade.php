@@ -60,9 +60,18 @@
                     <form wire:submit.prevent="{{ $isEdit ? 'update' : 'store' }}">
                         <div class="form-group mb-3">
                             <label for="title">Title</label>
-                            <input type="text" wire:model="title" class="form-control" id="title" name="title"
+                            <input type="text" wire:model.live="title" class="form-control" id="title" name="title"
                                 required>
                             @error('title')
+                                <span class="text-danger">{{ $message }}</span>
+                            @enderror
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="slug">Slug</label>
+                            <input type="text" wire:model="slug" class="form-control" id="slug" name="slug"
+                                required>
+                            @error('slug')
                                 <span class="text-danger">{{ $message }}</span>
                             @enderror
                         </div>

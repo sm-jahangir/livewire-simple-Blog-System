@@ -14,6 +14,12 @@ class CreatePost extends Component
         'body' => 'required',
     ];
 
+
+    public function updatedTitle($value)
+    {
+        $this->slug = Str::slug($value);
+    }
+
     public function store(){
         $this->validate();
         Post::create([

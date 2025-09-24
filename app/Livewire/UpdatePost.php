@@ -12,6 +12,11 @@ class UpdatePost extends Component
     public $post_id, $title, $slug, $body;
     public $post;
 
+    public function updatedTitle($value)
+    {
+        $this->slug = Str::slug($value);
+    }
+
     // load the post by ID when the component mounts
     public function mount($id)
     {
