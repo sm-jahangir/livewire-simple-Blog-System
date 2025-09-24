@@ -18,4 +18,5 @@ Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name
 Route::get('/user', User::class);
 Route::get('/counter', Counter::class);
 Route::get('/blog/create', App\Livewire\CreatePost::class)->name('blog.create');
+Route::get('/blog/{id}/edit', App\Livewire\UpdatePost::class)->name('blog.edit');
 Route::get('/blog', App\Livewire\Blog::class)->name('blog.index');

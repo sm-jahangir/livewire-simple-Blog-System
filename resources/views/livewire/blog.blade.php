@@ -29,8 +29,11 @@
                                     <td>{{ $post->title }}</td>
                                     <td>{{ $post->body }}</td>
                                     <td>
-                                        <button class="btn btn-sm btn-warning"
-                                            wire:click="edit({{ $post->id }})">Edit</button>
+                                        {{-- <button class="btn btn-sm btn-warning"
+                                            wire:click="edit({{ $post->id }})">Edit</button> --}}
+
+                                        <a href="{{ route('blog.edit', $post->id) }}" class="btn btn-sm btn-warning">Edit</a>
+
                                         <button class="btn btn-sm btn-danger" wire:click="delete({{ $post->id }})"
                                             onclick="return confirm('Are you sure?')">Delete</button>
                                     </td>
